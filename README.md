@@ -88,7 +88,3 @@ Proyecto académico para el curso **Herramientas Informáticas I** elaborado por
 3. **Tania Cahuari Pariona**
 4. **Bryan David Robladillo**
 5. **Integrante 5**
-
-## Licencia
-
-[Indica aquí la licencia seleccionada para el proyecto, si corresponde.]
