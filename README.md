@@ -8,7 +8,7 @@ Dashboard interactivo desarrollado en **R y Shiny** para explorar la mortalidad 
 
 ## Dashboard
 
-- **Aplicación publicada:** [Agregar aquí el enlace cuando esté disponible]
+- **Aplicación publicada:** [Abrir el Observatorio de Mortalidad Infantil](https://abarca-b9.shinyapps.io/Dashboard_Shiny_Mortalidad_Infantil/)
 - **Video de presentación:** [Agregar aquí el enlace al video]
 - **Repositorio:** [Observatorio de Mortalidad Infantil en GitHub](https://github.com/Abarca-B9/Observatorio-mortalidad-infantil-gapminder)
 
