@@ -14,7 +14,7 @@ Dashboard interactivo desarrollado en **R y Shiny** para explorar la mortalidad 
 
 ## Vista previa
 
-![Pestaña Contexto del Observatorio de Mortalidad Infantil](docs/capturas/contexto.png)
+<img src="docs/capturas/contexto.png" alt="Pestaña Contexto del Observatorio de Mortalidad Infantil" height="420">
 
 ## Secciones del dashboard
 
