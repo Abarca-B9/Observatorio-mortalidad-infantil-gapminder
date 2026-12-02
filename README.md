@@ -86,7 +86,7 @@ Proyecto académico para el curso **Herramientas Informáticas I** elaborado por
 1. **Abarca Silva, Brandon Enrique**
 2. **Gersin Volf Beron Campos**
 3. **Tania Cahuari Pariona**
-4. **Integrante 4**
+4. **Bryan David Robladillo**
 5. **Integrante 5**
 
 ## Licencia
