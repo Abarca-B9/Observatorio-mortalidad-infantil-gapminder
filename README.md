@@ -86,4 +86,4 @@ Proyecto académico para el curso **Herramientas Informáticas I** elaborado por
 2. **Gersin Volf Beron Campos**
 3. **Tania Cahuari Pariona**
 4. **Bryan David Robladillo**
-5. **Integrante 5**
+5. **Ghetsu Muñoz Rodriguez**
