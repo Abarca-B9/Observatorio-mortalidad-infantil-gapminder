@@ -82,9 +82,11 @@ Observatorio-mortalidad-infantil-gapminder/
 
 ## Autoría
 
-Proyecto académico para el curso **Herramientas Informáticas I** elaborado por:
+Proyecto académico para el curso **Herramientas Informáticas I** para la **Maestría en Economía** de la **Universidad Continental, Lima - Perú** elaborado por:
 1. **Abarca Silva, Brandon Enrique**
 2. **Gersin Volf Beron Campos**
 3. **Tania Cahuari Pariona**
 4. **Bryan David Robladillo**
 5. **Ghetsu Muñoz Rodriguez**
+
+**Docente: Joel Turco Quinto**
