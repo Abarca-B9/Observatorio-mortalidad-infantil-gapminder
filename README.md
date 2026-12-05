@@ -14,7 +14,7 @@ Dashboard interactivo desarrollado en **R y Shiny** para explorar la mortalidad 
 
 ## Vista previa
 
-<div align="center"> <img src="docs/capturas/contexto.png" alt="Pestaña Contexto del dashboard" width="85%"> </div>
+https://github.com/user-attachments/assets/3c9c2d16-782f-4e89-a7b9-d3ac1ac058d9
 
 ## Secciones del dashboard
 
